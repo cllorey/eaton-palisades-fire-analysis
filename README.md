@@ -20,6 +20,9 @@ This repository contains:
 ```
 eaton-palisades-fire-analysis
 ├── notebooks
+    ├── fire-analysis.ipynb
+    ├── fire-scars.ipynb
+    └── social-dimensions.ipynb
 ├── .gitignore
     ├── images
     └── data
