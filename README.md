@@ -19,12 +19,12 @@ This repository contains:
 
 ```
 eaton-palisades-fire-analysis
+├── images
 ├── notebooks
     ├── fire-analysis.ipynb
     ├── fire-scars.ipynb
     └── social-dimensions.ipynb
 ├── .gitignore
-    ├── images
     └── data
 └── README.md
 ```
